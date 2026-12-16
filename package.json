@@ -14,24 +14,24 @@
     "dev:server": "turbo run dev -F server --",
     "db:push": "turbo run db:push -F @stack-generator/db --",
     "db:studio": "turbo run db:studio -F @stack-generator/db --",
-    "db:generate": "turbo run db:generate -F @stack-generator/db --",
+    "db:generate": "npm run db:generate --workspace @stack-generator/db --",
     "db:migrate": "turbo run db:migrate -F @stack-generator/db --",
     "env:generate": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./packages/db/",
     "postinstall": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./packages/db/",
     "auth:generate": "cd apps/server && npm run auth:generate"
   },
   "dependencies": {
-    "zod": "^4.5.4"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@stack-generator/config": "*",
-    "@types/bun": "^1.4.2",
-    "turbo": "^2.10.12",
+    "@types/bun": "^1.4.5",
+    "turbo": "^2.11.15",
     "typescript": "^6.0.3",
-    "varlock": "1.18.0"
+    "varlock": "1.26.0"
   },
   "overrides": {
-    "@next/env": "npm:@varlock/nextjs-integration@1.2.2"
+    "@next/env": "npm:@varlock/nextjs-integration@2.0.1"
   },
   "packageManager": "npm@11.16.0",
   "allowScripts": {

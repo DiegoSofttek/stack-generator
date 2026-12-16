@@ -8,8 +8,8 @@
 
 {
   "$schema": "https://r2.better-t-stack.dev/schema.json",
-  "version": "3.44.3",
-  "createdAt": "2026-10-06T19:56:04.004Z",
+  "version": "3.49.7",
+  "createdAt": "2026-12-16T22:08:44.793Z",
   "reproducibleCommand": "npx create-better-t-stack@latest stack-generator --frontend next --backend hono --runtime bun --database postgres --orm drizzle --api trpc --auth better-auth --payments none --addons turborepo --examples none --db-setup none --web-deploy none --server-deploy none --no-git --package-manager npm --no-install",
   "database": "postgres",
   "orm": "drizzle",

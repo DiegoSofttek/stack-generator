@@ -1,7 +1,7 @@
 "use client";
 import { useQuery } from "@tanstack/react-query";
 
-import { trpc } from "@/utils/trpc";
+import { useTRPC } from "@/utils/trpc";
 
 const TITLE_TEXT = `
  ██████╗ ███████╗████████╗████████╗███████╗██████╗
@@ -20,6 +20,7 @@ const TITLE_TEXT = `
  `;
 
 export default function Home() {
+  const trpc = useTRPC();
   const healthCheck = useQuery(trpc.healthCheck.queryOptions());
 
   return (
