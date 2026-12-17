@@ -23,6 +23,6 @@
     "@types/pg": "^8.23.1",
     "drizzle-kit": "1.0.0-rc.6",
     "typescript": "^6.0.3",
-    "varlock": "1.26.0"
+    "varlock": "1.25.0"
   }
 }

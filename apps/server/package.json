@@ -16,16 +16,16 @@
     "@stack-generator/api": "*",
     "@stack-generator/auth": "*",
     "@stack-generator/db": "*",
-    "@trpc/server": "^11.36.15",
+    "@trpc/server": "^11.36.8",
     "better-auth": "1.7.30",
-    "hono": "^5.0.3",
-    "varlock": "1.26.0",
+    "hono": "^5.0.0",
+    "varlock": "1.25.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@stack-generator/config": "*",
-    "@types/bun": "^1.4.5",
-    "tsdown": "^0.23.10",
+    "@types/bun": "^1.4.4",
+    "tsdown": "^0.23.7",
     "typescript": "^6.0.3"
   }
 }
